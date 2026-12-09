@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" class="articles">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Articles · Yacklin Huang</title>
+    <meta name="description" content="Browse articles on Yacklin Huang’s personal site, including the flash fiction story Greater Cheese Hamster Meets Psychedelics.">
+    <script src="assets/theme.js"></script>
+    <script src="assets/article-search.js" defer></script>
+    <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+    <div class="toolbar">
+        <button id="theme-toggle" type="button" hidden>Light mode</button>
+        <nav aria-label="Main navigation">
+            <a href="index.html">About</a>
+            <a href="articles.html" aria-current="page">Articles</a>
+            <a href="miscellaneous.html">Miscellaneous</a>
+        </nav>
+    </div>
+    <main>
+        <header>
+            <h1>Articles</h1>
+        </header>
+        <div class="card">
+            <div id="article-search" role="search" hidden>
+                <label for="article-query">Search articles by title</label>
+                <input id="article-query" type="search" aria-controls="article-list">
+                <p id="search-status" role="status"></p>
+            </div>
+            <ul id="article-list" class="article-list">
+                <li>
+                    <a href="articles/greater-cheese-hamster-meets-psychedelics.html">
+                        <h2>Greater Cheese Hamster Meets Psychedelics</h2>
+                    </a>
+                    <p>A short fiction about a pantry inspector, a split wax rind, and a wheel of cheddar that refuses to hold still.</p>
+                </li>
+            </ul>
+        </div>
+    </main>
+</body>
+</html>
