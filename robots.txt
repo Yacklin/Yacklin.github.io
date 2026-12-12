@@ -1,1 +1,4 @@
+User-agent: *
+Allow: /
+
 Sitemap: https://yacklin.github.io/sitemap.xml
