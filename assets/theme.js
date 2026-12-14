@@ -6,6 +6,12 @@
         catch { /* Keep the current theme if storage is blocked. */ }
     }
     restore();
+    // Deter copying published text without interfering with form editing or selection.
+    document.addEventListener('copy', event => {
+        const target = event.target;
+        if (target instanceof Element && (target.matches('input, textarea') || target.isContentEditable)) return;
+        if (window.getSelection()?.toString()) event.preventDefault();
+    });
     document.addEventListener('DOMContentLoaded', () => {
         const button = document.getElementById('theme-toggle');
         function label() {
