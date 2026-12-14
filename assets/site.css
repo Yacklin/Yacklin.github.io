@@ -77,6 +77,38 @@ img { max-width: 100%; height: auto; }
 .card h4 { margin-bottom: 0; }
 .card img { display: block; margin: .75rem 0; }
 .chat-note { width: fit-content; padding: .5rem 1rem; border-radius: .5rem; background: var(--black); color: var(--ink); }
+#chatbot-label {
+    /* Botpress v2.2: the 4rem launcher sits 1.5rem from both edges. */
+    --launcher-inset: 1.5rem;
+    --launcher-radius: 2rem;
+    --tail-height: .5rem;
+    position: fixed;
+    bottom: calc(var(--launcher-inset) + 2 * var(--launcher-radius) + var(--tail-height));
+    right: var(--launcher-inset);
+    z-index: 10;
+    width: min(180px, calc(100% - 2 * var(--launcher-inset)));
+    padding: 4px 8px;
+    border-radius: 1rem;
+    background-color: #0dcaf0;
+    color: #000;
+    text-align: center;
+    font-style: italic;
+    font-size: calc(1.275rem + .3vw);
+    line-height: 1.5;
+    white-space: normal;
+}
+#chatbot-label::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    right: var(--launcher-radius);
+    transform: translateX(50%);
+    border-inline: .5rem solid transparent;
+    border-top: var(--tail-height) solid #0dcaf0;
+}
+@media (min-width: 1200px) {
+    #chatbot-label { font-size: 1.5rem; }
+}
 #article-query { display: block; width: 100%; max-width: 36rem; min-height: 44px; margin-top: .4rem; padding: .5rem .8rem; border: 1px solid var(--line); border-radius: .6rem; font: inherit; color: var(--ink); background: var(--panel); }
 .article-list a { display: block; padding-block: 1rem; border-top: 1px solid var(--line); text-decoration: none; }
 .article-list h2 { margin: 0; color: var(--blue); text-decoration: underline; text-underline-offset: .15em; }
