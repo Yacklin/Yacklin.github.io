@@ -252,7 +252,7 @@
         <div id="chatbot-label">
             Click me for explanations and interpretations of my cv
         </div>
-        <script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
+        <script src="https://cdn.botpress.cloud/webchat/v2.2/inject.js"></script>
         <script>
             window.botpress.init({
                 "botId": "c828f1a8-a1b4-4ebb-bd44-22932a37b85a",
@@ -261,7 +261,7 @@
                     "composerPlaceholder": "Can you generate an adapted resume of Yacklin based on the job description provided?",
                     "botName": "Greater Cheese Hamster",
                     "botAvatar": "https://files.bpcontent.cloud/2025/01/06/17/20250106170725-D59XEGQ2.jpeg",
-                    "botDescription": "This assistant is a recognized interpreter of Yacklin H' resume (CV) and what it generates only serve as suggestions and not part of any source material. Its main purpose is to have my resume adapted and adjusted on provided job description and help you have a better understanding to him.",
+                    "botDescription": "This assistant is a recognized interpreter of Yacklin H's resume (CV) and what it generates only serve as suggestions and not part of any source material. Its main purpose is to have my resume adapted and adjusted on provided job description and help you have a better understanding to him.",
                     "fabImage": "https://files.bpcontent.cloud/2025/01/06/17/20250106170725-D59XEGQ2.jpeg",
                     "website": {},
                     "email": {
@@ -285,13 +285,13 @@
                     "soundEnabled": true,
                     "proactiveMessageEnabled": true,
                     "proactiveBubbleMessage": "Bonjour/Hi, How can I help you?",
-                    "proactiveBubbleTriggerType": "afterDelay",
-                    "proactiveBubbleDelayTime": 5,
+                    "proactiveBubbleTriggerType": "afterUserIdle",
+                    "proactiveBubbleDelayTime": 1,
                     "conversationHistory": true,
                     "homePageEnabled": false,
                     "mainCardEnabled": false,
                     "conversationStartersEnabled": false,
-                    "conversationStarters": [],
+                    "conversationStarters": ["Need help?"],
                     "conversationStartersDisplayStyle": "cards"
                     },
                 "clientId": "24ef0ed6-db0d-4a98-9ce4-c0144abbb837"
